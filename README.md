@@ -1,2 +1,2 @@
 # Imato.AsyncLocker
-Named .net locks
+Named .net async locks
